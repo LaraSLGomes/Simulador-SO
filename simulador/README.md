@@ -21,8 +21,6 @@ Foram escolhidos 4 dos 6 algoritmos estudados em sala:
 | 3 | **Relógio** (Clock / Segunda Chance) | Aproximação eficiente do LRU com menor overhead de implementação. |
 | 4 | **Ótimo** (Belady's Algorithm) | Limite teórico inferior; serve como referência máxima de desempenho. |
 
-> Juntos, esses quatro algoritmos cobrem um espectro completo: do mais simples ao ideal teórico, permitindo uma comparação didática significativa.
-
 ---
 
 ## 3. Tecnologias
@@ -99,8 +97,6 @@ README.md        ← este arquivo
 ## 8. Link para o Repositório
 
 🔗 [https://github.com/SEU_USUARIO/SEU_REPOSITORIO](https://github.com/SEU_USUARIO/SEU_REPOSITORIO)
-
-> Substitua o link acima pelo endereço real do seu repositório no GitHub antes de entregar.
 
 ---
 
