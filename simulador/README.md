@@ -96,7 +96,7 @@ README.md        ← este arquivo
 
 ## 8. Link para o Repositório
 
-🔗 [https://github.com/SEU_USUARIO/SEU_REPOSITORIO](https://github.com/SEU_USUARIO/SEU_REPOSITORIO)](https://github.com/LaraSLGomes/Simulador-SO/tree/main)
+🔗 (https://github.com/LaraSLGomes/Simulador-SO/tree/main)
 
 ---
 
