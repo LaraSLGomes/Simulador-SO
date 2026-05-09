@@ -1,6 +1,5 @@
 import java.awt.*;
 import java.awt.event.*;
-import java.awt.geom.*;
 import java.util.*;
 import javax.swing.*;
 import javax.swing.border.*;
@@ -145,17 +144,18 @@ public class Simulador {
 
 class Janela extends JFrame {
 
+    private static final Color ROSA    = Color.PINK;
+    private static final Color LARANJA = Color.ORANGE;
+    private static final Color CINZA   = Color.GRAY;
+    private static final Color VERMELHO= Color.RED;
     private static final Color AZUL    = new Color(52, 73, 235);
-    private static final Color VERDE   = new Color(39, 174, 96);
-    private static final Color LARANJA = new Color(230, 126, 34);
-    private static final Color ROXO    = new Color(142, 68, 173);
     private static final Color FUNDO   = new Color(245, 246, 250);
 
     // nomes com acento (usados tanto no console quanto na interface)
     private static final String[] NOMES = {"FIFO", "LRU", "Rel\u00F3gio", "\u00D3timo"};
     // nomes sem acento para o console (ASCII puro)
     private static final String[] NOMES_CONSOLE = {"FIFO", "LRU", "Relogio", "Otimo"};
-    private static final Color[]  CORES = {AZUL, VERDE, LARANJA, ROXO};
+    private static final Color[]  CORES = {ROSA, LARANJA, CINZA, VERMELHO};
 
     private JTextField campoSeq;
     private JSpinner   campoFrames;
@@ -399,8 +399,6 @@ class Grafico extends JPanel {
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
         Graphics2D g2 = (Graphics2D) g.create();
-        g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING,      RenderingHints.VALUE_ANTIALIAS_ON);
-        g2.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
 
         int w = getWidth(), h = getHeight();
 
@@ -443,8 +441,8 @@ class Grafico extends JPanel {
             int x  = pL + i * gW + (gW - bW) / 2;
             int y  = pT + cH - bH;
 
-            g2.setPaint(new GradientPaint(x, y, cores[i].brighter(), x, y + bH, cores[i].darker()));
-            g2.fill(new RoundRectangle2D.Float(x, y, bW, bH, 8, 8));
+            g2.setColor(cores[i]);
+            g2.fillRect(x, y, bW, bH);
 
             FontMetrics fm = g2.getFontMetrics(new Font("Arial", Font.BOLD, 12));
             g2.setFont(new Font("Arial", Font.BOLD, 12));
